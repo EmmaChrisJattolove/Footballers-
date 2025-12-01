@@ -1,0 +1,60 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+}
+
+html{
+    box-sizing: border-box;
+}
+
+*, *:before, *:before{
+    box-sizing: inherit;
+}
+
+.column{
+    float: left;
+    width: 33.3%;
+    margin-top: 16px;
+    padding: 0 8px;
+}
+
+.section{
+    padding: 50px;
+    text-align: center;
+    background-color: skyblue;
+}
+
+.card{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+p{
+    text-align: center;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    
+}
+.btn{
+    width: 50%;
+    height: 30px;
+    color: lightcoral;
+    border: none;
+    border-radius: 15px ;
+    background-color: aqua;
+    margin: 40px;
+    gr
+}
+
+.img{
+    width: 23%;
+    padding-top: 5rem;
+    margin: auto;
+    cursor: pointer;
+}
+.img:hover{
+    cursor: pointer;
+    filter: grayscale(100%);
+    transition: transform 0.5s;
+}
